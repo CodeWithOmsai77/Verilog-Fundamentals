@@ -109,8 +109,6 @@ A hands-on repository documenting my progression in digital logic, Verilog RTL d
 
 ### 11. Finite State Machines (FSM)
 
-The repository now includes two implementations of an overlapping **101 serial sequence detector**, demonstrating the difference between Mealy and Moore state-machine architectures.
-
 | Project | Description | Link |
 |---|---|---|
 | Mealy 101 Sequence Detector | Detects the serial pattern `101`; output depends on the current state and input. Uses overlapping detection. | [Open](./FSM/Mealy_Machines/01_Seq_101) |
