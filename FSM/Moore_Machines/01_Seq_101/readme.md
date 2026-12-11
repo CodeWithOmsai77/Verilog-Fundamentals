@@ -26,6 +26,14 @@ In a **Moore Machine**, the output depends **only on the current state**, not di
 
 ## How to Run Simulation (Icarus Verilog & GTKWave)
 
+### 1. GTKWave Waveform
+![GTKWave Simulation Waveform](.//images/Screenshot%202026-12-11%20123653.png)
+
+### 2. Console Monitor Output
+![Simulation Console Output](./images/Screenshot%202026-12-11%20123506.png)
+
+---
+
 ```bash
 # Compile the design and testbench
 iverilog -o sim.out seq_101.v tb_seq_101.v
