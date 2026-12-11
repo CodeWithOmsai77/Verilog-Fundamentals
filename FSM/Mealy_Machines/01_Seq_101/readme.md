@@ -22,9 +22,13 @@ In a **Mealy Machine**, the output depends on both the **current state** and the
 | `tb_seq_101.v` | Self-checking / stimulus testbench generating clock, reset, and serial bit patterns. |
 
 ---
+### 1. GTKWave Waveform
+![GTKWave Simulation Waveform](./Screenshot%202026-12-11%20125015.png)
 
+### 2. Console Monitor Output
+![Simulation Console Output](./Screenshot%202026-12-11%20125043.png)
 ## How to Run Simulation (Icarus Verilog & GTKWave)
-
+---
 ```bash
 # Compile the design and testbench
 iverilog -o sim.out seq_101.v tb_seq_101.v
