@@ -24,7 +24,7 @@ In a **Mealy Machine**, the output depends on both the **current state** and the
 
 ---
 ### 1. GTKWave Waveform
-![GTKWave Simulation Waveform](./images/Screenshot%202026-12-11%20125015.png)
+![GTKWave Simulation Waveform](./images/Screenshot%202026-12-11%20212652.png)
 
 ### 2. Console Monitor Output
 ![Simulation Console Output](./images/Screenshot%202026-12-11%20212031.png)
