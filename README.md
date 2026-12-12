@@ -112,6 +112,7 @@ A hands-on repository documenting my progression in digital logic, Verilog RTL d
 | Project | Description | Link |
 |---|---|---|
 | Mealy 101 Sequence Detector | Detects the serial pattern `101`; output depends on the current state and input. Uses overlapping detection. | [Open](./FSM/Mealy_Machines/01_Seq_101) |
+| Mealy 1101 Sequence Detector | Detects the serial pattern `1101`; output depends on the current state and input. Includes a Verilog RTL module and testbench. | [Open](./FSM/Mealy_Machines/02_Seq_1101) |
 | Moore 101 Sequence Detector | Detects the serial pattern `101`; output depends only on the current state. Uses overlapping detection. | [Open](./FSM/Moore_Machines/01_Seq_101) |
 
 **FSM concepts practised:**
@@ -122,7 +123,7 @@ A hands-on repository documenting my progression in digital logic, Verilog RTL d
 - Clock and asynchronous reset handling.
 - Testbench stimulus, simulation output, and GTKWave waveform inspection.
 
-Each sequence-detector directory contains its RTL module, testbench, project README, and simulation screenshots.
+The Mealy 1101 project includes its RTL module, testbench, project README, and an images directory. The 101 projects are maintained in their respective Mealy and Moore directories.
 
 ---
 
@@ -167,6 +168,17 @@ Verilog-Fundamentals/
 │   └── Shift_Registers/
 │       ├── Johnson_Counter/
 │       └── SISO_Shift_Register/
+├── FSM/
+│   ├── Mealy_Machines/
+│   │   ├── 01_Seq_101/
+│   │   └── 02_Seq_1101/
+│   │       ├── images/
+│   │       ├── readme.md
+│   │       ├── seq_1101.v
+│   │       ├── tb_seq_1101.v
+│   │       └── sim
+│   └── Moore_Machines/
+│       └── 01_Seq_101/
 ├── Makefile
 ├── Makefile_and_RTL_Automation_Notes.md
 └── README.md
