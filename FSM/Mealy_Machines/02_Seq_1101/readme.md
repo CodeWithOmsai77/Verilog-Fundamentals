@@ -27,7 +27,7 @@ In a **Mealy Machine**, the output depends on both the **current state** and the
 ![GTKWave Simulation Waveform](./images/Screenshot%202026-12-11%20125015.png)
 
 ### 2. Console Monitor Output
-![Simulation Console Output](./images/Screenshot%202026-12-11%20125043.png)
+![Simulation Console Output](./images/Screenshot%202026-12-11%20212031.png)
 
 ## How to Run Simulation (Icarus Verilog & GTKWave)
 ---
