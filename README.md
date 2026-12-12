@@ -127,6 +127,9 @@ In a Moore FSM, the output depends only on the present state.
 | Project | Description | Link |
 |---|---|---|
 | Moore 101 Sequence Detector | Detects the serial pattern `101`; output depends only on the current state. Uses overlapping detection. | [Open](./FSM/Moore_Machines/01_Seq_101) |
+| Moore 1101 Sequence Detector | Detects the serial pattern `1101`; output depends only on the current state. | [Open](./FSM/Moore_Machines/02_Seq_1101) |
+| Moore 1110 Sequence Detector | Detects the serial pattern `1110`; output depends only on the current state. | [Open](./FSM/Moore_Machines/03_Seq_1110) |
+| Moore 0110 Sequence Detector | Detects the serial pattern `0110`; output depends only on the current state. | [Open](./FSM/Moore_Machines/04_Seq_0110) |
 
 **FSM concepts practised:**
 - State encoding and state-transition logic.
@@ -136,7 +139,7 @@ In a Moore FSM, the output depends only on the present state.
 - Clock and asynchronous reset handling.
 - Testbench stimulus, simulation output, and GTKWave waveform inspection.
 
-The Mealy sequence-detector projects include 101, 1101, 1110, and 0110 implementations. The 1110 and 0110 projects include RTL, self-checking testbenches, project documentation, and waveform/console screenshots. The Moore 101 project is maintained separately under the Moore directory.
+Both Mealy and Moore sequence-detector implementations are maintained separately. Each FSM type currently includes detectors for 101, 1101, 1110, and 0110. Project folders contain the corresponding RTL and testbench files, with documentation and simulation evidence where available.
 
 ---
 
@@ -186,17 +189,12 @@ Verilog-Fundamentals/
 │   │   ├── 01_Seq_101/
 │   │   ├── 02_Seq_1101/
 │   │   ├── 03_Seq_1110/
-│   │   │   ├── images/
-│   │   │   ├── readme.md
-│   │   │   ├── seq_1110.v
-│   │   │   └── tb_seq_1110.v
 │   │   └── 04_Seq_0110/
-│   │       ├── images/
-│   │   │   ├── readme.md
-│   │   │   ├── seq_0110.v
-│   │   │   └── tb_seq_0110.v
 │   └── Moore_Machines/
-│       └── 01_Seq_101/
+│       ├── 01_Seq_101/
+│       ├── 02_Seq_1101/
+│       ├── 03_Seq_1110/
+│       └── 04_Seq_0110/
 ├── Makefile
 ├── Makefile_and_RTL_Automation_Notes.md
 └── README.md
