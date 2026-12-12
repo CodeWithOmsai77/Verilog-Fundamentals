@@ -24,10 +24,10 @@ In a **Moore Machine**, the output depends **only on the current state**, not di
 
 ---
 ### 1. GTKWave Waveform
-![GTKWave Simulation Waveform](./images/waveform.png)
+![GTKWave Simulation Waveform](./images/Screenshot%202026-12-12%20193905.png)
 
 ### 2. Console Monitor Output
-![Simulation Console Output](./images/console.png)
+![Simulation Console Output](./images/Screenshot%202026-12-12%20193955.png)
 
 ## How to Run Simulation (Icarus Verilog & GTKWave)
 ---
