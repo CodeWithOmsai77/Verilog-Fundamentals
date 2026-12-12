@@ -109,10 +109,21 @@ A hands-on repository documenting my progression in digital logic, Verilog RTL d
 
 ### 11. Finite State Machines (FSM)
 
+#### 11.1 Mealy Machines
+
+In a Mealy FSM, the output depends on both the present state and the current input.
+
 | Project | Description | Link |
 |---|---|---|
 | Mealy 101 Sequence Detector | Detects the serial pattern `101`; output depends on the current state and input. Uses overlapping detection. | [Open](./FSM/Mealy_Machines/01_Seq_101) |
 | Mealy 1101 Sequence Detector | Detects the serial pattern `1101`; output depends on the current state and input. Includes a Verilog RTL module and testbench. | [Open](./FSM/Mealy_Machines/02_Seq_1101) |
+
+#### 11.2 Moore Machines
+
+In a Moore FSM, the output depends only on the present state.
+
+| Project | Description | Link |
+|---|---|---|
 | Moore 101 Sequence Detector | Detects the serial pattern `101`; output depends only on the current state. Uses overlapping detection. | [Open](./FSM/Moore_Machines/01_Seq_101) |
 
 **FSM concepts practised:**
