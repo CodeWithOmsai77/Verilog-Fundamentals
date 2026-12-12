@@ -116,7 +116,9 @@ In a Mealy FSM, the output depends on both the present state and the current inp
 | Project | Description | Link |
 |---|---|---|
 | Mealy 101 Sequence Detector | Detects the serial pattern `101`; output depends on the current state and input. Uses overlapping detection. | [Open](./FSM/Mealy_Machines/01_Seq_101) |
-| Mealy 1101 Sequence Detector | Detects the serial pattern `1101`; output depends on the current state and input. Includes a Verilog RTL module and testbench. | [Open](./FSM/Mealy_Machines/02_Seq_1101) |
+| Mealy 1101 Sequence Detector | Detects the serial pattern `1101`; output depends on the current state and input. | [Open](./FSM/Mealy_Machines/02_Seq_1101) |
+| Mealy 1110 Sequence Detector | Detects the serial pattern `1110`; output depends on the current state and input. | [Open](./FSM/Mealy_Machines/03_Seq_1110) |
+| Mealy 0110 Sequence Detector | Detects the serial pattern `0110` with overlapping detection. | [Open](./FSM/Mealy_Machines/04_Seq_0110) |
 
 #### 11.2 Moore Machines
 
@@ -134,7 +136,7 @@ In a Moore FSM, the output depends only on the present state.
 - Clock and asynchronous reset handling.
 - Testbench stimulus, simulation output, and GTKWave waveform inspection.
 
-The Mealy 1101 project includes its RTL module, testbench, project README, and an images directory. The 101 projects are maintained in their respective Mealy and Moore directories.
+The Mealy sequence-detector projects include 101, 1101, 1110, and 0110 implementations. The 1110 and 0110 projects include RTL, self-checking testbenches, project documentation, and waveform/console screenshots. The Moore 101 project is maintained separately under the Moore directory.
 
 ---
 
@@ -182,12 +184,17 @@ Verilog-Fundamentals/
 ├── FSM/
 │   ├── Mealy_Machines/
 │   │   ├── 01_Seq_101/
-│   │   └── 02_Seq_1101/
+│   │   ├── 02_Seq_1101/
+│   │   ├── 03_Seq_1110/
+│   │   │   ├── images/
+│   │   │   ├── readme.md
+│   │   │   ├── seq_1110.v
+│   │   │   └── tb_seq_1110.v
+│   │   └── 04_Seq_0110/
 │   │       ├── images/
-│   │       ├── readme.md
-│   │       ├── seq_1101.v
-│   │       ├── tb_seq_1101.v
-│   │       └── sim
+│   │   │   ├── readme.md
+│   │   │   ├── seq_0110.v
+│   │   │   └── tb_seq_0110.v
 │   └── Moore_Machines/
 │       └── 01_Seq_101/
 ├── Makefile
