@@ -1,36 +1,48 @@
-# Complement Generator (Verilog HDL)
+# Complement Generator
 
-A Verilog HDL implementation of a **1's and 2's Complement Generator** along with a testbench and waveform verification.
+A Verilog RTL implementation of a **1's and 2's Complement Generator** that computes the bitwise inverse (1's complement) and the two's complement (`~a + 1`) of a binary input operand.
 
-## Files in This Folder
+*(Update the port names, bit-widths, and logic summary below if your `complement_generator.v` uses different names.)*
 
-- [`complement_generator.v`](./complement_generator.v) — RTL design module for generating complements.
-- [`tb_complement.v`](./tb_complement.v) — Testbench for functional verification across multiple input cases.
+---
 
-## Overview
+## Port Description
 
-Binary complements are fundamental to digital arithmetic, especially for signed number representation and subtraction using adders:
+| Port | Direction | Width | Description |
+|------|-----------|-------|-------------|
+| `a` | Input | 4-bit (`[3:0]`) | Binary input operand |
+| `ones_comp` | Output | 4-bit (`[3:0]`) | 1's complement output (`~a`) |
+| `twos_comp` | Output | 4-bit (`[3:0]`) | 2's complement output (`~a + 1`) |
 
-- **1's Complement:** Inverts every bit of the binary input (`~A`).
-- **2's Complement:** Adds `1` to the 1's complement (`~A + 1`).
+---
 
-## Waveform & Output
+## Logic Summary
 
-<p align="center">
-  <img src="./images/Screenshot%202026-12-21%20122416.png" alt="Complement Generator Screenshot 1" width="48%" />
-  <img src="./images/Screenshot%202026-12-21%20122525.png" alt="Complement Generator Screenshot 2" width="48%" />
-</p>
+- `ones_comp = ~a` (inverts every bit of the input)
+- `twos_comp = ~a + 1` (adds `1` to the 1's complement)
 
-## How to Run Simulation
+---
 
-Using **Icarus Verilog** and **GTKWave**:
+## Verification
+
+The testbench verifies the complement generator across input test cases in `tb_complement.v` and generates waveform dumps for inspection in GTKWave.
+
+### 1. Simulation Screenshot 1
+![Simulation screenshot 1](./images/Screenshot%202026-12-21%20122416.png)
+
+### 2. Simulation Screenshot 2
+![Simulation screenshot 2](./images/Screenshot%202026-12-21%20122525.png)
+
+---
+
+## How to Run Simulation (Icarus Verilog & GTKWave)
 
 ```bash
 # Compile the design and testbench
-iverilog -o complement_sim complement_generator.v tb_complement.v
+iverilog -g2012 -Wall -o complement.out complement_generator.v tb_complement.v
 
 # Run the simulation
-vvp complement_sim
+vvp complement.out
 
 # Open the waveform in GTKWave (replace filename if different)
 gtkwave dump.vcd
