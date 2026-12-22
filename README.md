@@ -16,6 +16,16 @@ A hands-on repository documenting my progression in digital logic, Verilog RTL d
 
 ## Project Index
 
+## Verilog Design and Testbench Templates
+
+| Project | Description | Link |
+|---|---|---|
+| Verilog Structure | Reusable RTL module skeleton and self-checking testbench workflow, with inline flowchart screenshots | [Open](./Verilog_Basics/Verilog_Structure) |
+
+These are **starter templates**, not a finished runnable design: fill in module ports, logic, testbench signals, DUT connections, and the placeholder `TOTAL_CASES` / `actual` / `expected` expressions before compiling.
+
+---
+
 ### 1. Logic Gates
 
 | Project | Link |
@@ -169,8 +179,13 @@ Verilog-Fundamentals/
 │   ├── Combinational/
 │   │   ├── Multiplexers/
 │   │   └── Demultiplexer/
-│   └── Converter/
-│       └── Binary_to_Grey/
+│   ├── Converter/
+│   │   └── Binary_to_Grey/
+│   └── Verilog_Structure/
+│       ├── design_name.v
+│       ├── tb_design.v
+│       ├── readme.md
+│       └── images/
 ├── RTL_Design/
 │   ├── Combinational/
 │   │   ├── ALU/
