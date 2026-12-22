@@ -13,10 +13,10 @@ A reference template for writing clean, modular Verilog designs along with a sel
 ## Flowcharts
 
 ### 1. Design / Module Structure Flow
-![Verilog Module Structure Flowchart](./images/Screenshot%202026-12-22%20104514.png)
+![Verilog Self-Checking Testbench Flowchart](./images/Screenshot%202026-12-22%20104533.png)
 
 ### 2. Testbench / Self-Checking Flow
-![Verilog Self-Checking Testbench Flowchart](./images/Screenshot%202026-12-22%20104533.png)
+![Verilog Module Structure Flowchart](./images/Screenshot%202026-12-22%20104514.png)
 
 ---
 
